@@ -13,6 +13,14 @@
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Acesse o Canal de Prévias">
   <meta name="twitter:description" content="Acesse o canal no Telegram.">
+  <!-- Google Analytics (carrega antes do redirecionamento para contabilizar o acesso) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-78EDZ3ZF2K"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-78EDZ3ZF2K');
+  </script>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     html, body { height: 100%; background: #000; }
@@ -23,7 +31,10 @@
 <body>
   <p>Redirecionando para o conteúdo...</p>
   <script>
-    window.location.replace('https://t.me/+o6ZbNPP-BSIzMGVh');
+    (function() {
+      var url = 'https://t.me/+o6ZbNPP-BSIzMGVh';
+      setTimeout(function() { window.location.replace(url); }, 400);
+    })();
   </script>
 </body>
 </html>
